@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CityCare Hospital</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>CityCare Hospital</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#register">Register Patient</a>
+      <a href="#about">About Us</a>
+    </nav>
+  </header>
+
+  <section id="home">
+    <h2>Welcome to CityCare Hospital</h2>
+    <p>Your health is our priority. Use the registration form to add new patients.</p>
+  </section>
+
+  <section id="register">
+    <h2>Patient Registration Form</h2>
+    <form id="patientForm">
+      <label>Full Name: <input type="text" id="name" required></label>
+      <label>Email: <input type="email" id="email" required></label>
+      <label>Phone: <input type="tel" id="phone" required pattern="[0-9]{10}"></label>
+      <label>Age: <input type="number" id="age" required min="1" max="120"></label>
+      <label>Disease / Issue: <input type="text" id="disease" required></label>
+      <button type="submit">Register</button>
+    </form>
+
+    <h3>Registered Patients</h3>
+    <table id="patientTable">
+      <thead>
+        <tr>
+          <th>Name</th><th>Email</th><th>Phone</th><th>Age</th><th>Disease</th><th>Actions</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>CityCare Hospital has been serving patients with dedication and excellence since 1995.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 CityCare Hospital</p>
+  </footer>
+
+  <!-- Custom Modal -->
+  <div id="customModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2 id="modalTitle"></h2>
+      <p id="modalMessage"></p>
+      <div id="modalButtons"></div>
+    </div>
+  </div>
+</body>
+</html>
